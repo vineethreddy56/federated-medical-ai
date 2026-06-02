@@ -1,0 +1,20 @@
+# requirements.txt
+# Install with: pip install -r requirements.txt
+
+# ── Federated Learning ───────────────────────
+flwr==1.7.0                # Flower: FL framework
+
+# ── Deep Learning ────────────────────────────
+torch==2.2.0               # PyTorch
+torchvision==0.17.0        # Datasets (MNIST), transforms
+
+# ── Privacy ──────────────────────────────────
+opacus==1.4.0              # Differential privacy for PyTorch
+
+# ── Blockchain ───────────────────────────────
+web3==6.15.1               # Ethereum interaction
+eth-account==0.11.0        # Wallet/signing utilities
+
+# ── Utilities ────────────────────────────────
+numpy==1.26.4
+tqdm==4.66.1               # Progress bars
